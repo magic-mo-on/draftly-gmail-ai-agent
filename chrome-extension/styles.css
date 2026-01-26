@@ -1,0 +1,15 @@
+
+#draftly-btn {
+  background-color: #1a73e8;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  margin-left: 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+#draftly-btn:hover {
+  background-color: #1558b0;
+}
